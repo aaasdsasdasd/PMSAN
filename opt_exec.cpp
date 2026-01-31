@@ -17,7 +17,7 @@ static int  cc_par_cnt = 1;         /* Param count, including argv0      */
 
 /* Copy argv to cc_params, making the necessary edits. */
 // opt -load-pass-plugin /home/cwk/cwk/noname/llvm_try/llvmhello.so -passes=memory-trace *.ll -S -o modified_*.ll
-
+//used for fast and auto-mated compile multiple source code file
 
 static char** target_files;
 static int target_opt_count = 0;

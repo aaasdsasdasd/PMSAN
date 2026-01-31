@@ -48,7 +48,7 @@ std::string filter_file[2] = {
   "/home/cwk/cwk/noname/llvm_try/filterdram"
 };
 
-
+//this is file used for filter function, it tagged every load/store and record them in a file
 
 static size_t freed_value = 0xfdfdfdfdfdfdfdfd;
 static uint32_t freed_32value = 0xfdfdfdfd;

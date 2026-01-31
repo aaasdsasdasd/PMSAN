@@ -1,5 +1,5 @@
 #define _GNU_SOURCE
-
+//used for float zone to register code in main function before execuing
 
 // #include <iostream>
 #include <signal.h>

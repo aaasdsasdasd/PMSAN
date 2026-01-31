@@ -24,7 +24,7 @@
 #include <unordered_set>
 #include <algorithm>
 
-//this pass is used for long-run sanitize check.
+//this pass is used for long-run sanitizer check. it doesn't contain tagging code, but requires static file.
 
 using namespace llvm;
 
